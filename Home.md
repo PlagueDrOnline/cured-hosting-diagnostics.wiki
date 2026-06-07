@@ -1,7 +1,3 @@
-¡Órale, Pappi! Let's get that **Wiki** built. Here is the professional, authoritative content for your repository's Wiki, perfectly aligned with the "PlagueDr" brand and your proprietary model.
-
----
-
 # Cured Hosting Diagnostics: Official Documentation
 
 Welcome to the central knowledge base for the Cured Hosting suite. This suite is engineered for professionals who demand security, performance, and revenue-generating utility in a single, proprietary package.
